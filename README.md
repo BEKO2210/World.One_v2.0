@@ -12,14 +12,14 @@
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 09.12.2026 03:36 UTC
+> **Letzte Aktualisierung:** 09.12.2026 20:24 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **48.4**/100 | ↓ -0.3 | 25% |
-| 🟡 Gesellschaft | **56.1**/100 | → +0 | 25% |
+| 🟡 Umwelt | **48.4**/100 | → +0 | 25% |
+| 🟡 Gesellschaft | **56.4**/100 | ↑ +0.3 | 25% |
 | 🟢 Wirtschaft | **73.1**/100 | → +0 | 20% |
 | 🟢 Fortschritt | **78.1**/100 | → +0 | 20% |
 | 🔵 Momentum | **81**/100 | → +0 | 10% |
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **427 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **64** | WAQI |
+| Luftqualität (Ø) | AQI **69** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -64,7 +64,7 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
+| Nachrichten-Sentiment | **-0.05** (—) | GDELT |
 | Crypto Fear & Greed | **5/100** (Extreme Fear) | Alternative.me |
 
 ---
@@ -255,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 09.12.2026 03:36 UTC | 64/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 09.12.2026 20:24 UTC | 63/65 Quellen aktiv
 </sub>
