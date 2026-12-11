@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "fetched_at": "2026-12-10T14:03:12.948Z",
+    "fetched_at": "2026-12-11T09:19:51.237Z",
     "source": "cache-pipeline",
     "version": "1.0"
   },
@@ -495,14 +495,10 @@
       "label": "US Consumer Price Index",
       "unit": "idx",
       "latest": {
-        "value": 337.476,
-        "date": "2026-10-01"
+        "value": 337.196,
+        "date": "2026-11-01"
       },
       "history": [
-        {
-          "date": "2016-11-01",
-          "value": 242.026
-        },
         {
           "date": "2016-12-01",
           "value": 242.637
@@ -974,6 +970,10 @@
         {
           "date": "2026-10-01",
           "value": 337.476
+        },
+        {
+          "date": "2026-11-01",
+          "value": 337.196
         }
       ]
     },
@@ -1471,14 +1471,10 @@
       "label": "10Y Treasury Yield",
       "unit": "%",
       "latest": {
-        "value": 5.01,
-        "date": "2026-12-08"
+        "value": 4.92,
+        "date": "2026-12-09"
       },
       "history": [
-        {
-          "date": "2025-12-24",
-          "value": 4.15
-        },
         {
           "date": "2025-12-26",
           "value": 4.14
@@ -2430,6 +2426,10 @@
         {
           "date": "2026-12-08",
           "value": 5.01
+        },
+        {
+          "date": "2026-12-09",
+          "value": 4.92
         }
       ]
     },
@@ -2437,8 +2437,8 @@
       "label": "10Y-2Y Treasury Spread",
       "unit": "%",
       "latest": {
-        "value": 0.14,
-        "date": "2026-12-09"
+        "value": 0.15,
+        "date": "2026-12-10"
       },
       "history": [
         {
@@ -3396,6 +3396,10 @@
         {
           "date": "2026-12-09",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.15
         }
       ]
     },
@@ -4312,7 +4316,7 @@
   },
   "derived": {
     "us_inflation_yoy": {
-      "value": 4.08,
+      "value": 3.73,
       "unit": "%",
       "source": "FRED CPIAUCSL (YoY calc)"
     },
@@ -4322,7 +4326,7 @@
       "source": "FRED FEDFUNDS"
     },
     "yield_curve_spread": {
-      "value": 0.14,
+      "value": 0.15,
       "unit": "%",
       "signal": "normal",
       "source": "FRED T10Y2Y"
