@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 67.9 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 64.9 / 100 🟢 POSITIV
 
 ```
-██████████████░░░░░░  67.9/100  ↑ +0
+█████████████░░░░░░░  64.9/100  ↓ -3
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 11.12.2026 09:19 UTC
+> **Letzte Aktualisierung:** 12.12.2026 05:54 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **48.5**/100 | → +0 | 25% |
-| 🟡 Gesellschaft | **56.1**/100 | → +0 | 25% |
+| 🟡 Umwelt | **42.7**/100 | ↓ -5.8 | 25% |
+| 🟡 Gesellschaft | **56.6**/100 | ↑ +0.5 | 25% |
 | 🟢 Wirtschaft | **73.1**/100 | → +0 | 20% |
 | 🟢 Fortschritt | **78.1**/100 | → +0 | 20% |
-| 🔵 Momentum | **81**/100 | → +0 | 10% |
+| 🟢 Momentum | **75**/100 | ↓ -6 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **427 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **74** | WAQI |
+| Luftqualität (Ø) | AQI **65** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -56,7 +56,7 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Internet-Nutzer | **73.6%** (5.4 Mrd) | ITU |
-| Alphabetisierung | **87.7%** | UNESCO |
+| Alphabetisierung | **87.4%** | UNESCO |
 | Wiss. Publikationen | **3.3 Mio/Jahr** | arXiv/Scopus |
 | GitHub Commits | **142.0 Mio/Tag** | GitHub |
 
@@ -64,17 +64,17 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
-| Crypto Fear & Greed | **5/100** (Extreme Fear) | Alternative.me |
+| Nachrichten-Sentiment | **0.28** (—) | GDELT |
+| Crypto Fear & Greed | **7/100** (Extreme Fear) | Alternative.me |
 
 ---
 
-## 📈 Momentum: 17/21 Trends positiv
+## 📈 Momentum: 12/16 Trends positiv
 
 <details>
-<summary>Alle 21 Indikatoren anzeigen</summary>
+<summary>Alle 16 Indikatoren anzeigen</summary>
 
-#### ✅ Verbessert sich (17)
+#### ✅ Verbessert sich (12)
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
@@ -82,11 +82,6 @@
 - **BIP-Wachstum**: +23.3%
 - **Inflation**: -12.0%
 - **Arbeitslosigkeit**: -19.1%
-- **BIP pro Kopf**: +14.0%
-- **Globaler Handel**: +7.5%
-- **Alphabetisierung**: +0.7%
-- **Mobilfunk**: +3.8%
-- **F&E Ausgaben**: +10.8%
 - **Elektrizitätszugang**: +1.1%
 - **Trinkwasser**: +2.7%
 - **Gesundheitsausgaben**: +1.1%
@@ -157,71 +152,71 @@ world-one/
 
 | Quelle | Vertrauen | Letztes Update |
 |--------|-----------|----------------|
-| [NASA GISTEMP](https://data.giss.nasa.gov/gistemp/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA (CO2)](https://gml.noaa.gov/ccgg/trends/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA Mauna Loa CO2 Monthly](https://gml.noaa.gov/webdata/ccgg/trends/co2/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA NCEI (Ocean SST)](https://www.ncei.noaa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA NCEI (Monthly Temp)](https://www.ncei.noaa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA STAR (Sea Level)](https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/) | ⭐⭐⭐ | 2026-12-11 |
-| [NASA Sea Level](https://sealevel.nasa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA Coral Reef Watch](https://coralreefwatch.noaa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [Open-Meteo](https://open-meteo.com/) | ⭐⭐ | 2026-12-11 |
-| [Open-Meteo (Air Quality)](https://air-quality-api.open-meteo.com/) | ⭐⭐ | 2026-12-11 |
-| [WAQI (Air Quality)](https://aqicn.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Environment)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Forest Area)](https://data.worldbank.org/indicator/AG.LND.FRST.ZS) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Renewable Energy)](https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS) | ⭐⭐⭐ | 2026-12-11 |
-| [NSIDC (Arktis)](https://nsidc.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [Our World in Data (CO2 backup)](https://ourworldindata.org/co2-emissions) | ⭐⭐⭐ | 2026-12-11 |
-| [GBIF (Biodiversity)](https://www.gbif.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [IUCN Red List](https://www.iucnredlist.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Society)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Health: Life Exp/DTP3)](https://data.worldbank.org/topic/health) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Hunger)](https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS) | ⭐⭐⭐ | 2026-12-11 |
-| [ACLED (Konflikte)](https://acleddata.com/) | ⭐⭐⭐ | 2026-12-11 |
-| [UCDP (Uppsala Conflict)](https://ucdp.uu.se/) | ⭐⭐⭐ | 2026-12-11 |
-| [ReliefWeb (Conflicts)](https://reliefweb.int/) | ⭐⭐⭐ | 2026-12-11 |
-| [UNHCR](https://data.unhcr.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [Freedom House](https://freedomhouse.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [GDELT (Conflicts)](https://www.gdeltproject.org/) | ⭐⭐ | 2026-12-11 |
-| [disease.sh (COVID)](https://disease.sh/) | ⭐⭐ | 2026-12-11 |
-| [disease.sh (Global Outbreaks)](https://disease.sh/) | ⭐⭐ | 2026-12-11 |
-| [World Bank (Economy)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [IMF WEO](https://www.imf.org/en/Publications/WEO) | ⭐⭐⭐ | 2026-12-11 |
-| [FRED (St. Louis Fed)](https://fred.stlouisfed.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [Alternative.me (Fear & Greed)](https://alternative.me/crypto/) | ⭐⭐ | 2026-12-11 |
-| [CoinGecko (Crypto)](https://www.coingecko.com/) | ⭐⭐ | 2026-12-11 |
-| [Exchange Rate API (USD)](https://open.er-api.com/) | ⭐⭐ | 2026-12-11 |
-| [Exchange Rate API (EUR)](https://open.er-api.com/) | ⭐⭐ | 2026-12-11 |
-| [Forbes / Oxfam (Wealth)](https://www.forbes.com/billionaires/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Tech)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (Internet/Mobile)](https://data.worldbank.org/indicator/IT.NET.USER.ZS) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank (R&D Spending)](https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS) | ⭐⭐⭐ | 2026-12-11 |
-| [GitHub API](https://api.github.com/) | ⭐⭐ | 2026-12-11 |
-| [arXiv](https://arxiv.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [Spaceflight News](https://spaceflightnewsapi.net/) | ⭐⭐ | 2026-12-11 |
-| [ISS Tracker (Open Notify)](http://api.open-notify.org/) | ⭐⭐ | 2026-12-11 |
-| [USGS Earthquakes](https://earthquake.usgs.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [USGS Volcanoes](https://volcanoes.usgs.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [GDACS (Disaster Alert EU)](https://www.gdacs.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA Space Weather](https://www.swpc.noaa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [GDELT Project](https://www.gdeltproject.org/) | ⭐⭐ | 2026-12-11 |
-| [NewsAPI (world/climate/conflict)](https://newsapi.org/) | ⭐⭐ | 2026-12-11 |
-| [UN News (RSS)](https://news.un.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [WHO News (RSS)](https://www.who.int/) | ⭐⭐⭐ | 2026-12-11 |
-| [UNHCR (RSS)](https://www.unhcr.org/) | ⭐⭐⭐ | 2026-12-11 |
-| [ReliefWeb (RSS)](https://reliefweb.int/) | ⭐⭐⭐ | 2026-12-11 |
-| [NASA (RSS)](https://www.nasa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [NASA Earth Observatory](https://earthobservatory.nasa.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [ESA (RSS)](https://www.esa.int/) | ⭐⭐⭐ | 2026-12-11 |
-| [NOAA Climate.gov (RSS)](https://www.climate.gov/) | ⭐⭐⭐ | 2026-12-11 |
-| [BBC World (RSS)](https://www.bbc.com/news/world) | ⭐⭐⭐ | 2026-12-11 |
-| [DW News (RSS)](https://www.dw.com/) | ⭐⭐⭐ | 2026-12-11 |
-| [Al Jazeera (RSS)](https://www.aljazeera.com/) | ⭐⭐⭐ | 2026-12-11 |
-| [Guardian World (RSS)](https://www.theguardian.com/world) | ⭐⭐⭐ | 2026-12-11 |
-| [France24 (RSS)](https://www.france24.com/) | ⭐⭐⭐ | 2026-12-11 |
-| [World Bank News (Google News)](https://news.google.com/) | ⭐⭐ | 2026-12-11 |
-| [IMF News (Google News)](https://news.google.com/) | ⭐⭐ | 2026-12-11 |
+| [NASA GISTEMP](https://data.giss.nasa.gov/gistemp/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA (CO2)](https://gml.noaa.gov/ccgg/trends/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA Mauna Loa CO2 Monthly](https://gml.noaa.gov/webdata/ccgg/trends/co2/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA NCEI (Ocean SST)](https://www.ncei.noaa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA NCEI (Monthly Temp)](https://www.ncei.noaa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA STAR (Sea Level)](https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/) | ⭐⭐⭐ | 2026-12-12 |
+| [NASA Sea Level](https://sealevel.nasa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA Coral Reef Watch](https://coralreefwatch.noaa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [Open-Meteo](https://open-meteo.com/) | ⭐⭐ | 2026-12-12 |
+| [Open-Meteo (Air Quality)](https://air-quality-api.open-meteo.com/) | ⭐⭐ | 2026-12-12 |
+| [WAQI (Air Quality)](https://aqicn.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Environment)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Forest Area)](https://data.worldbank.org/indicator/AG.LND.FRST.ZS) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Renewable Energy)](https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS) | ⭐⭐⭐ | 2026-12-12 |
+| [NSIDC (Arktis)](https://nsidc.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [Our World in Data (CO2 backup)](https://ourworldindata.org/co2-emissions) | ⭐⭐⭐ | 2026-12-12 |
+| [GBIF (Biodiversity)](https://www.gbif.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [IUCN Red List](https://www.iucnredlist.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Society)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Health: Life Exp/DTP3)](https://data.worldbank.org/topic/health) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Hunger)](https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS) | ⭐⭐⭐ | 2026-12-12 |
+| [ACLED (Konflikte)](https://acleddata.com/) | ⭐⭐⭐ | 2026-12-12 |
+| [UCDP (Uppsala Conflict)](https://ucdp.uu.se/) | ⭐⭐⭐ | 2026-12-12 |
+| [ReliefWeb (Conflicts)](https://reliefweb.int/) | ⭐⭐⭐ | 2026-12-12 |
+| [UNHCR](https://data.unhcr.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [Freedom House](https://freedomhouse.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [GDELT (Conflicts)](https://www.gdeltproject.org/) | ⭐⭐ | 2026-12-12 |
+| [disease.sh (COVID)](https://disease.sh/) | ⭐⭐ | 2026-12-12 |
+| [disease.sh (Global Outbreaks)](https://disease.sh/) | ⭐⭐ | 2026-12-12 |
+| [World Bank (Economy)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [IMF WEO](https://www.imf.org/en/Publications/WEO) | ⭐⭐⭐ | 2026-12-12 |
+| [FRED (St. Louis Fed)](https://fred.stlouisfed.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [Alternative.me (Fear & Greed)](https://alternative.me/crypto/) | ⭐⭐ | 2026-12-12 |
+| [CoinGecko (Crypto)](https://www.coingecko.com/) | ⭐⭐ | 2026-12-12 |
+| [Exchange Rate API (USD)](https://open.er-api.com/) | ⭐⭐ | 2026-12-12 |
+| [Exchange Rate API (EUR)](https://open.er-api.com/) | ⭐⭐ | 2026-12-12 |
+| [Forbes / Oxfam (Wealth)](https://www.forbes.com/billionaires/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Tech)](https://data.worldbank.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (Internet/Mobile)](https://data.worldbank.org/indicator/IT.NET.USER.ZS) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank (R&D Spending)](https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS) | ⭐⭐⭐ | 2026-12-12 |
+| [GitHub API](https://api.github.com/) | ⭐⭐ | 2026-12-12 |
+| [arXiv](https://arxiv.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [Spaceflight News](https://spaceflightnewsapi.net/) | ⭐⭐ | 2026-12-12 |
+| [ISS Tracker (Open Notify)](http://api.open-notify.org/) | ⭐⭐ | 2026-12-12 |
+| [USGS Earthquakes](https://earthquake.usgs.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [USGS Volcanoes](https://volcanoes.usgs.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [GDACS (Disaster Alert EU)](https://www.gdacs.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA Space Weather](https://www.swpc.noaa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [GDELT Project](https://www.gdeltproject.org/) | ⭐⭐ | 2026-12-12 |
+| [NewsAPI (world/climate/conflict)](https://newsapi.org/) | ⭐⭐ | 2026-12-12 |
+| [UN News (RSS)](https://news.un.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [WHO News (RSS)](https://www.who.int/) | ⭐⭐⭐ | 2026-12-12 |
+| [UNHCR (RSS)](https://www.unhcr.org/) | ⭐⭐⭐ | 2026-12-12 |
+| [ReliefWeb (RSS)](https://reliefweb.int/) | ⭐⭐⭐ | 2026-12-12 |
+| [NASA (RSS)](https://www.nasa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [NASA Earth Observatory](https://earthobservatory.nasa.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [ESA (RSS)](https://www.esa.int/) | ⭐⭐⭐ | 2026-12-12 |
+| [NOAA Climate.gov (RSS)](https://www.climate.gov/) | ⭐⭐⭐ | 2026-12-12 |
+| [BBC World (RSS)](https://www.bbc.com/news/world) | ⭐⭐⭐ | 2026-12-12 |
+| [DW News (RSS)](https://www.dw.com/) | ⭐⭐⭐ | 2026-12-12 |
+| [Al Jazeera (RSS)](https://www.aljazeera.com/) | ⭐⭐⭐ | 2026-12-12 |
+| [Guardian World (RSS)](https://www.theguardian.com/world) | ⭐⭐⭐ | 2026-12-12 |
+| [France24 (RSS)](https://www.france24.com/) | ⭐⭐⭐ | 2026-12-12 |
+| [World Bank News (Google News)](https://news.google.com/) | ⭐⭐ | 2026-12-12 |
+| [IMF News (Google News)](https://news.google.com/) | ⭐⭐ | 2026-12-12 |
 
 ## 🚀 Setup
 
@@ -255,5 +250,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 11.12.2026 09:19 UTC | 63/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 12.12.2026 05:54 UTC | 58/65 Quellen aktiv
 </sub>
