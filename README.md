@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 66.4 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 66.3 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  66.4/100  ↓ -1.5
+█████████████░░░░░░░  66.3/100  ↓ -0.1
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 16.12.2026 05:48 UTC
+> **Letzte Aktualisierung:** 16.12.2026 17:01 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **42.4**/100 | ↓ -6.3 | 25% |
-| 🟡 Gesellschaft | **56.6**/100 | ↑ +0.6 | 25% |
-| 🟢 Wirtschaft | **73.1**/100 | → +0 | 20% |
-| 🟢 Fortschritt | **78.1**/100 | → +0 | 20% |
-| 🔵 Momentum | **81**/100 | ↓ -0.3 | 10% |
+| 🟡 Umwelt | **42.5**/100 | → +0.1 | 25% |
+| 🟡 Gesellschaft | **56.1**/100 | ↓ -0.5 | 25% |
+| 🟢 Wirtschaft | **72.9**/100 | → -0.2 | 20% |
+| 🟢 Fortschritt | **78.5**/100 | ↑ +0.4 | 20% |
+| 🔵 Momentum | **81**/100 | → +0 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **427 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **75** | WAQI |
+| Luftqualität (Ø) | AQI **79** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -47,7 +47,7 @@
 ### 💰 Wirtschaft
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
-| BIP-Wachstum | **2.92%** | IMF |
+| BIP-Wachstum | **2.95%** | IMF |
 | Gini-Index | **42** | World Bank |
 | Extreme Armut | **824.3 Mio** | World Bank |
 | Milliardäre | **3.4K** (36.4% Vermögen) | Forbes 2026 / WID |
@@ -55,8 +55,8 @@
 ### 🚀 Fortschritt
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
-| Internet-Nutzer | **73.6%** (5.4 Mrd) | ITU |
-| Alphabetisierung | **87.7%** | UNESCO |
+| Internet-Nutzer | **74.1%** (5.4 Mrd) | ITU |
+| Alphabetisierung | **87.9%** | UNESCO |
 | Wiss. Publikationen | **3.3 Mio/Jahr** | arXiv/Scopus |
 | GitHub Commits | **142.0 Mio/Tag** | GitHub |
 
@@ -64,7 +64,7 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **0.28** (—) | GDELT |
+| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
 | Crypto Fear & Greed | **6/100** (Extreme Fear) | Alternative.me |
 
 ---
@@ -78,18 +78,18 @@
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
-- **Internet-Zugang**: +12.1%
-- **BIP-Wachstum**: +23.3%
-- **Inflation**: -12.0%
+- **Internet-Zugang**: +12.9%
+- **BIP-Wachstum**: +24.0%
+- **Inflation**: -11.9%
 - **Arbeitslosigkeit**: -19.1%
-- **BIP pro Kopf**: +14.0%
-- **Globaler Handel**: +7.5%
+- **BIP pro Kopf**: +14.1%
+- **Globaler Handel**: +8.6%
 - **Alphabetisierung**: +0.7%
-- **Mobilfunk**: +3.8%
-- **F&E Ausgaben**: +10.8%
+- **Mobilfunk**: +4.2%
+- **F&E Ausgaben**: +8.5%
 - **Elektrizitätszugang**: +1.1%
 - **Trinkwasser**: +2.7%
-- **Gesundheitsausgaben**: +1.1%
+- **Gesundheitsausgaben**: +1.2%
 - **Urbanisierung**: +1.4%
 - **Patentanmeldungen**: +9.6%
 
@@ -255,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 16.12.2026 05:48 UTC | 64/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 16.12.2026 17:01 UTC | 64/65 Quellen aktiv
 </sub>
