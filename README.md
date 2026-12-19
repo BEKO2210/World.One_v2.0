@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 66.2 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 67.7 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  66.2/100  ↑ +0.4
+██████████████░░░░░░  67.7/100  ↑ +1.5
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 19.12.2026 04:49 UTC
+> **Letzte Aktualisierung:** 19.12.2026 11:52 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **44.6**/100 | → +0.1 | 25% |
-| 🟡 Gesellschaft | **55.6**/100 | → +0 | 25% |
-| 🟢 Wirtschaft | **71.4**/100 | ↓ -1.6 | 20% |
+| 🟡 Umwelt | **47.6**/100 | ↑ +3 | 25% |
+| 🟡 Gesellschaft | **55.4**/100 | ↓ -0.2 | 25% |
+| 🟢 Wirtschaft | **73**/100 | ↑ +1.6 | 20% |
 | 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
-| 🟢 Momentum | **80**/100 | ↓ -1 | 10% |
+| 🔵 Momentum | **81**/100 | ↑ +1 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **65** | WAQI |
+| Luftqualität (Ø) | AQI **62** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -64,23 +64,24 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
+| Nachrichten-Sentiment | **-0.69** (—) | GDELT |
 | Crypto Fear & Greed | **12/100** (Extreme Fear) | Alternative.me |
 
 ---
 
-## 📈 Momentum: 16/20 Trends positiv
+## 📈 Momentum: 17/21 Trends positiv
 
 <details>
-<summary>Alle 20 Indikatoren anzeigen</summary>
+<summary>Alle 21 Indikatoren anzeigen</summary>
 
-#### ✅ Verbessert sich (16)
+#### ✅ Verbessert sich (17)
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
 - **Internet-Zugang**: +12.9%
 - **BIP-Wachstum**: +24.0%
 - **Inflation**: -11.9%
+- **Arbeitslosigkeit**: -19.1%
 - **BIP pro Kopf**: +14.1%
 - **Globaler Handel**: +8.6%
 - **Alphabetisierung**: +0.7%
@@ -95,7 +96,7 @@
 #### ❌ Verschlechtert sich (4)
 - **CO2-Konzentration**: +1.9%
 - **Waldfläche**: -0.2%
-- **CO2 pro Kopf**: +3.1%
+- **CO2 pro Kopf**: +1.4%
 - **Militärausgaben (% BIP)**: +8.6%
 
 </details>
@@ -254,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 19.12.2026 04:49 UTC | 59/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 19.12.2026 11:52 UTC | 61/65 Quellen aktiv
 </sub>
