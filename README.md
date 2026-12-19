@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 67.7 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 67 / 100 🟢 POSITIV
 
 ```
-██████████████░░░░░░  67.7/100  ↑ +1.5
+█████████████░░░░░░░  67/100  ↓ -0.7
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 19.12.2026 11:52 UTC
+> **Letzte Aktualisierung:** 19.12.2026 16:50 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **47.6**/100 | ↑ +3 | 25% |
-| 🟡 Gesellschaft | **55.4**/100 | ↓ -0.2 | 25% |
-| 🟢 Wirtschaft | **73**/100 | ↑ +1.6 | 20% |
+| 🟡 Umwelt | **45.1**/100 | ↓ -2.5 | 25% |
+| 🟡 Gesellschaft | **56**/100 | ↑ +0.6 | 25% |
+| 🟢 Wirtschaft | **73**/100 | → +0 | 20% |
 | 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
-| 🔵 Momentum | **81**/100 | ↑ +1 | 10% |
+| 🔵 Momentum | **81**/100 | → +0 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **62** | WAQI |
+| Luftqualität (Ø) | AQI **65** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -255,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 19.12.2026 11:52 UTC | 61/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 19.12.2026 16:50 UTC | 64/65 Quellen aktiv
 </sub>
