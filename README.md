@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 66 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 67.1 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  66/100  ↓ -0.3
+█████████████░░░░░░░  67.1/100  ↑ +1.1
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 22.12.2026 00:20 UTC
+> **Letzte Aktualisierung:** 22.12.2026 13:56 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **42.2**/100 | → -0.2 | 25% |
+| 🟡 Umwelt | **45.5**/100 | ↑ +3.3 | 25% |
 | 🟡 Gesellschaft | **56.1**/100 | → +0 | 25% |
 | 🟢 Wirtschaft | **73**/100 | → +0 | 20% |
 | 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
-| 🟢 Momentum | **80**/100 | ↓ -1 | 10% |
+| 🔵 Momentum | **81**/100 | ↑ +1 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **81** | WAQI |
+| Luftqualität (Ø) | AQI **76** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -69,12 +69,12 @@
 
 ---
 
-## 📈 Momentum: 16/20 Trends positiv
+## 📈 Momentum: 17/21 Trends positiv
 
 <details>
-<summary>Alle 20 Indikatoren anzeigen</summary>
+<summary>Alle 21 Indikatoren anzeigen</summary>
 
-#### ✅ Verbessert sich (16)
+#### ✅ Verbessert sich (17)
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
@@ -91,6 +91,7 @@
 - **Trinkwasser**: +2.7%
 - **Gesundheitsausgaben**: +1.2%
 - **Urbanisierung**: +1.4%
+- **Patentanmeldungen**: +9.6%
 
 #### ❌ Verschlechtert sich (4)
 - **CO2-Konzentration**: +1.9%
@@ -254,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 22.12.2026 00:20 UTC | 62/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 22.12.2026 13:56 UTC | 64/65 Quellen aktiv
 </sub>
