@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 67.1 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 67.6 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  67.1/100  ↑ +0
+██████████████░░░░░░  67.6/100  ↑ +0.5
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 23.12.2026 13:29 UTC
+> **Letzte Aktualisierung:** 23.12.2026 22:58 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **45.4**/100 | → -0.1 | 25% |
+| 🟡 Umwelt | **48.1**/100 | ↑ +2.7 | 25% |
 | 🟡 Gesellschaft | **56.1**/100 | → +0 | 25% |
 | 🟢 Wirtschaft | **73**/100 | → +0 | 20% |
 | 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
-| 🔵 Momentum | **81**/100 | → +0 | 10% |
+| 🟢 Momentum | **80**/100 | ↓ -1 | 10% |
 
 ---
 
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **78** | WAQI |
+| Luftqualität (Ø) | AQI **80** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -64,17 +64,17 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
+| Nachrichten-Sentiment | **-0.43** (—) | GDELT |
 | Crypto Fear & Greed | **10/100** (Extreme Fear) | Alternative.me |
 
 ---
 
-## 📈 Momentum: 17/21 Trends positiv
+## 📈 Momentum: 16/20 Trends positiv
 
 <details>
-<summary>Alle 21 Indikatoren anzeigen</summary>
+<summary>Alle 20 Indikatoren anzeigen</summary>
 
-#### ✅ Verbessert sich (17)
+#### ✅ Verbessert sich (16)
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
@@ -82,7 +82,6 @@
 - **BIP-Wachstum**: +24.0%
 - **Inflation**: -11.9%
 - **Arbeitslosigkeit**: -19.1%
-- **BIP pro Kopf**: +14.1%
 - **Globaler Handel**: +8.6%
 - **Alphabetisierung**: +0.7%
 - **Mobilfunk**: +4.2%
@@ -255,5 +254,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 23.12.2026 13:29 UTC | 64/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 23.12.2026 22:58 UTC | 62/65 Quellen aktiv
 </sub>
