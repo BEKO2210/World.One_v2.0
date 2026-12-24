@@ -1,50 +1,49 @@
 {
   "meta": {
-    "generated": "2026-12-23T22:58:10.359Z",
+    "generated": "2026-12-24T05:39:20.104Z",
     "version": "2.0.0",
     "sources_count": 65,
-    "sources_available": 62,
-    "sources_success_rate": 95,
-    "next_update": "2026-12-24T04:58:10.359Z",
+    "sources_available": 63,
+    "sources_success_rate": 97,
+    "next_update": "2026-12-24T11:39:20.104Z",
     "realtimePulse": {
-      "environment": -0.92,
-      "society": 0.04,
-      "economy": -0.64,
-      "progress": 0.8,
+      "environment": -1,
+      "society": 0,
+      "economy": -0.59,
+      "progress": 0.47,
       "details": {
-        "quakeCount": 47,
+        "quakeCount": 51,
         "maxMagnitude": 5.3,
-        "avgGlobalTemp": 17.2,
-        "newsSentiment": -0.43,
-        "cryptoFearGreed": 10,
-        "arxivPapers": 20
+        "avgGlobalTemp": 19,
+        "cryptoFearGreed": 13,
+        "arxivPapers": 5
       }
     },
     "cacheFreshness": {
       "environment": {
-        "newest": "2026-12-23T22:58:09.782Z",
-        "oldest": "2026-12-23T22:57:47.794Z",
+        "newest": "2026-12-24T05:39:19.578Z",
+        "oldest": "2026-12-24T05:39:00.775Z",
         "newestHours": 0,
         "oldestHours": 0,
         "sourceCount": 6
       },
       "society": {
-        "newest": "2026-12-23T22:58:10.202Z",
+        "newest": "2026-12-24T05:39:19.961Z",
         "oldest": "2026-11-06T14:04:30.633Z",
         "newestHours": 0,
-        "oldestHours": 1136.9,
+        "oldestHours": 1143.6,
         "sourceCount": 4
       },
       "economy": {
-        "newest": "2026-12-23T22:58:06.143Z",
-        "oldest": "2026-12-23T22:58:06.143Z",
+        "newest": "2026-12-24T05:39:16.362Z",
+        "oldest": "2026-12-24T05:39:16.362Z",
         "newestHours": 0,
         "oldestHours": 0,
         "sourceCount": 1
       },
       "progress": {
-        "newest": "2026-12-23T22:58:03.752Z",
-        "oldest": "2026-12-23T22:57:57.819Z",
+        "newest": "2026-12-24T05:39:14.425Z",
+        "oldest": "2026-12-24T05:39:13.038Z",
         "newestHours": 0,
         "oldestHours": 0,
         "sourceCount": 2
@@ -52,12 +51,12 @@
     }
   },
   "worldIndex": {
-    "value": 67.6,
+    "value": 67.8,
     "rawValue": 64.4,
     "label": "POSITIV",
     "zone": "positive",
-    "previous": 67.1,
-    "change": 0.5,
+    "previous": 67.6,
+    "change": 0.2,
     "trend": "improving",
     "carryingCapacity": {
       "checks": {
@@ -66,8 +65,8 @@
           "passed": true
         },
         "balance": {
-          "multiplier": 1.05,
-          "ratio": 0.8
+          "multiplier": 1.052,
+          "ratio": 0.8095238095238095
         },
         "cascading": {
           "penalty": 0,
@@ -97,13 +96,13 @@
         },
         "momentum": {
           "direction": "expansion",
-          "position": "elastic",
-          "level": 1
+          "position": "capacitive",
+          "level": 2
         }
       },
       "indicators": {
         "environment": {
-          "bufferDistance": 38.9,
+          "bufferDistance": 38.8,
           "recoveryTime": 0,
           "maintenanceCost": 0.16
         },
@@ -118,12 +117,12 @@
           "maintenanceCost": 2.77
         },
         "progress": {
-          "bufferDistance": 74.7,
+          "bufferDistance": 74.4,
           "recoveryTime": 0,
           "maintenanceCost": 4.76
         },
         "momentum": {
-          "bufferDistance": 76.5,
+          "bufferDistance": 77.6,
           "recoveryTime": 0,
           "maintenanceCost": 0
         }
@@ -133,25 +132,25 @@
   },
   "subScores": {
     "environment": {
-      "value": 48.1,
+      "value": 48,
       "label": "GEMISCHT",
       "zone": "mixed",
       "weight": 0.25,
-      "trend": "improving",
-      "change": 2.7,
+      "trend": "stable",
+      "change": -0.1,
       "indicators": [
         {
           "name": "Globale Temperaturanomalie",
           "value": "+1.19°C",
           "score": 60,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:57:54.404Z",
+          "fetchedAt": "2026-12-24T05:39:07.373Z",
           "ageHours": 0,
           "source": "NASA GISTEMP v4 (base 1951-1980)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:57:54.404Z",
+          "retrievedAt": "2026-12-24T05:39:07.373Z",
           "tier": "live"
         },
         {
@@ -159,13 +158,13 @@
           "value": "429 ppm",
           "score": 32,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:43:37.427Z",
-          "ageHours": 0.2,
+          "fetchedAt": "2026-12-24T05:35:33.269Z",
+          "ageHours": 0.1,
           "source": "NOAA Mauna Loa",
           "trendMethod": "3y-avg",
           "cadence": "monthly",
           "dataAsOf": "2026-11",
-          "retrievedAt": "2026-12-23T22:43:37.427Z",
+          "retrievedAt": "2026-12-24T05:35:33.269Z",
           "tier": "live"
         },
         {
@@ -173,13 +172,13 @@
           "value": "31.1%",
           "score": 56,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:57:54.528Z",
+          "fetchedAt": "2026-12-24T05:39:07.472Z",
           "ageHours": 0,
           "source": "World Bank / FAO (AG.LND.FRST.ZS)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2023,
-          "retrievedAt": "2026-12-23T22:57:54.528Z",
+          "retrievedAt": "2026-12-24T05:39:07.472Z",
           "tier": "live"
         },
         {
@@ -187,26 +186,26 @@
           "value": "33.76%",
           "score": 56,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:57:54.639Z",
+          "fetchedAt": "2026-12-24T05:39:08.398Z",
           "ageHours": 0,
           "source": "Ember / Our World in Data (Strommix)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:57:54.639Z",
+          "retrievedAt": "2026-12-24T05:39:08.398Z",
           "tier": "live"
         },
         {
           "name": "Luftqualität (Global Avg AQI)",
-          "value": 80,
+          "value": 89,
           "score": 45,
           "trend": "stable",
-          "fetchedAt": "2026-12-23T22:58:09.782Z",
+          "fetchedAt": "2026-12-24T05:39:19.578Z",
           "ageHours": 0,
           "source": "WAQI official stations (13 cities)",
           "cadence": "realtime",
-          "dataAsOf": "2026-12-23T22:58:09.782Z",
-          "retrievedAt": "2026-12-23T22:58:09.782Z",
+          "dataAsOf": "2026-12-24T05:39:19.578Z",
+          "retrievedAt": "2026-12-24T05:39:19.578Z",
           "tier": "live"
         },
         {
@@ -214,13 +213,13 @@
           "value": "4.81 Mio km²",
           "score": 39,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:55:39.089Z",
+          "fetchedAt": "2026-12-24T05:38:01.345Z",
           "ageHours": 0,
           "source": "NSIDC Sea Ice Index v4",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2026,
-          "retrievedAt": "2026-12-23T22:55:39.089Z",
+          "retrievedAt": "2026-12-24T05:38:01.345Z",
           "tier": "live"
         },
         {
@@ -228,12 +227,12 @@
           "value": "0 laufend, -0 Pkt",
           "score": 100,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:57:47.794Z",
+          "fetchedAt": "2026-12-24T05:39:00.775Z",
           "ageHours": 0,
           "source": "GDACS (JRC/EU)",
           "cadence": "realtime",
-          "dataAsOf": "2026-12-23T22:57:47.794Z",
-          "retrievedAt": "2026-12-23T22:57:47.794Z",
+          "dataAsOf": "2026-12-24T05:39:00.775Z",
+          "retrievedAt": "2026-12-24T05:39:00.775Z",
           "tier": "live"
         }
       ]
@@ -251,13 +250,13 @@
           "value": "73.48 Jahre",
           "score": 67,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:58:03.647Z",
+          "fetchedAt": "2026-12-24T05:39:14.246Z",
           "ageHours": 0,
           "source": "World Bank (SP.DYN.LE00.IN)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2024,
-          "retrievedAt": "2026-12-23T22:58:03.647Z",
+          "retrievedAt": "2026-12-24T05:39:14.246Z",
           "tier": "live"
         },
         {
@@ -265,13 +264,13 @@
           "value": "37.4/1000",
           "score": 66,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:58:03.647Z",
+          "fetchedAt": "2026-12-24T05:39:14.246Z",
           "ageHours": 0,
           "source": "World Bank (SH.DYN.MORT)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2024,
-          "retrievedAt": "2026-12-23T22:58:03.647Z",
+          "retrievedAt": "2026-12-24T05:39:14.246Z",
           "tier": "live"
         },
         {
@@ -279,12 +278,12 @@
           "value": 59,
           "score": 29,
           "trend": "declining",
-          "fetchedAt": "2026-12-23T22:56:30.291Z",
+          "fetchedAt": "2026-12-24T05:38:48.872Z",
           "ageHours": 0,
           "source": "ACLED/Crisis Group (baseline)",
           "cadence": "monthly",
           "dataAsOf": null,
-          "retrievedAt": "2026-12-23T22:56:30.291Z",
+          "retrievedAt": "2026-12-24T05:38:48.872Z",
           "tier": "static"
         },
         {
@@ -292,13 +291,13 @@
           "value": "91.9%",
           "score": 84,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:47:14.653Z",
-          "ageHours": 0.2,
+          "fetchedAt": "2026-12-24T05:35:36.386Z",
+          "ageHours": 0.1,
           "source": "World Bank (raw)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2024,
-          "retrievedAt": "2026-12-23T22:47:14.653Z",
+          "retrievedAt": "2026-12-24T05:35:36.386Z",
           "tier": "live"
         },
         {
@@ -306,13 +305,13 @@
           "value": "73.7%",
           "score": 56,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:47:31.009Z",
-          "ageHours": 0.2,
+          "fetchedAt": "2026-12-24T05:35:36.476Z",
+          "ageHours": 0.1,
           "source": "World Bank (raw)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2024,
-          "retrievedAt": "2026-12-23T22:47:31.009Z",
+          "retrievedAt": "2026-12-24T05:35:36.476Z",
           "tier": "live"
         },
         {
@@ -334,7 +333,7 @@
           "score": 50,
           "trend": "declining",
           "fetchedAt": "2026-11-06T14:04:30.633Z",
-          "ageHours": 1136.9,
+          "ageHours": 1143.6,
           "source": "Freedom House – Freedom in the World 2026",
           "cadence": "annual",
           "dataAsOf": 2025,
@@ -356,13 +355,13 @@
           "value": "2.95%",
           "score": 72,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:49:19.096Z",
+          "fetchedAt": "2026-12-24T05:35:37.106Z",
           "ageHours": 0.1,
           "source": "World Bank / IMF",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:49:19.096Z",
+          "retrievedAt": "2026-12-24T05:35:37.106Z",
           "tier": "live"
         },
         {
@@ -370,12 +369,12 @@
           "value": 42,
           "score": 51,
           "trend": "stable",
-          "fetchedAt": "2026-12-23T22:49:36.901Z",
+          "fetchedAt": "2026-12-24T05:35:37.166Z",
           "ageHours": 0.1,
           "source": "World Bank",
           "cadence": "annual",
           "dataAsOf": null,
-          "retrievedAt": "2026-12-23T22:49:36.901Z",
+          "retrievedAt": "2026-12-24T05:35:37.166Z",
           "tier": "static"
         },
         {
@@ -383,13 +382,13 @@
           "value": "3.2%",
           "score": 93,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:49:49.927Z",
+          "fetchedAt": "2026-12-24T05:35:37.250Z",
           "ageHours": 0.1,
           "source": "World Bank (FP.CPI.TOTL.ZG)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:49:49.927Z",
+          "retrievedAt": "2026-12-24T05:35:37.250Z",
           "tier": "live"
         },
         {
@@ -397,13 +396,13 @@
           "value": "4.79%",
           "score": 79,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:50:07.323Z",
+          "fetchedAt": "2026-12-24T05:35:37.348Z",
           "ageHours": 0.1,
           "source": "World Bank / ILO",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:50:07.323Z",
+          "retrievedAt": "2026-12-24T05:35:37.348Z",
           "tier": "live"
         },
         {
@@ -411,12 +410,12 @@
           "value": "10.12%",
           "score": 75,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:57:46.598Z",
+          "fetchedAt": "2026-12-24T05:38:59.382Z",
           "ageHours": 0,
           "source": "World Bank PIP ($3.00/Tag, 2021 PPP)",
           "cadence": "annual",
           "dataAsOf": 2024,
-          "retrievedAt": "2026-12-23T22:57:46.598Z",
+          "retrievedAt": "2026-12-24T05:38:59.382Z",
           "tier": "live"
         },
         {
@@ -424,12 +423,12 @@
           "value": "3.88%",
           "score": 68.96000000000001,
           "trend": "stable",
-          "fetchedAt": "2026-12-23T22:58:06.143Z",
+          "fetchedAt": "2026-12-24T05:39:16.362Z",
           "ageHours": 0,
           "source": "FRED (St. Louis Fed)",
           "cadence": "monthly",
           "dataAsOf": "2026-11-01",
-          "retrievedAt": "2026-12-23T22:58:06.143Z",
+          "retrievedAt": "2026-12-24T05:39:16.362Z",
           "tier": "live"
         },
         {
@@ -437,36 +436,36 @@
           "value": "0.17%",
           "score": 80,
           "trend": "stable",
-          "fetchedAt": "2026-12-23T22:58:06.143Z",
+          "fetchedAt": "2026-12-24T05:39:16.362Z",
           "ageHours": 0,
           "source": "FRED (St. Louis Fed)",
           "cadence": "daily",
           "dataAsOf": "2026-12-23",
-          "retrievedAt": "2026-12-23T22:58:06.143Z",
+          "retrievedAt": "2026-12-24T05:39:16.362Z",
           "tier": "live"
         }
       ]
     },
     "progress": {
-      "value": 78.5,
+      "value": 78.2,
       "label": "POSITIV",
       "zone": "positive",
       "weight": 0.2,
-      "trend": "stable",
-      "change": 0,
+      "trend": "declining",
+      "change": -0.3,
       "indicators": [
         {
           "name": "Internet-Durchdringung",
           "value": "74.1%",
           "score": 82,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:58:03.752Z",
+          "fetchedAt": "2026-12-24T05:39:14.425Z",
           "ageHours": 0,
           "source": "World Bank (IT.NET.USER.ZS)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:58:03.752Z",
+          "retrievedAt": "2026-12-24T05:39:14.425Z",
           "tier": "live"
         },
         {
@@ -474,13 +473,13 @@
           "value": "87.9%",
           "score": 76,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:53:49.030Z",
-          "ageHours": 0.1,
+          "fetchedAt": "2026-12-24T05:36:26.122Z",
+          "ageHours": 0,
           "source": "World Bank / UNESCO",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:53:49.030Z",
+          "retrievedAt": "2026-12-24T05:36:26.122Z",
           "tier": "live"
         },
         {
@@ -488,13 +487,13 @@
           "value": "2.58%",
           "score": 65,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:53:38.660Z",
-          "ageHours": 0.1,
+          "fetchedAt": "2026-12-24T05:36:25.686Z",
+          "ageHours": 0,
           "source": "World Bank",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2023,
-          "retrievedAt": "2026-12-23T22:53:38.660Z",
+          "retrievedAt": "2026-12-24T05:36:25.686Z",
           "tier": "live"
         },
         {
@@ -502,13 +501,13 @@
           "value": "112.6/100",
           "score": 87,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:58:03.752Z",
+          "fetchedAt": "2026-12-24T05:39:14.425Z",
           "ageHours": 0,
           "source": "World Bank (IT.CEL.SETS.P2)",
           "trendMethod": "3y-avg",
           "cadence": "annual",
           "dataAsOf": 2025,
-          "retrievedAt": "2026-12-23T22:58:03.752Z",
+          "retrievedAt": "2026-12-24T05:39:14.425Z",
           "tier": "live"
         },
         {
@@ -516,39 +515,39 @@
           "value": "555 Repos >50k★",
           "score": 80,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:53:34.136Z",
+          "fetchedAt": "2026-12-24T05:35:39.344Z",
           "ageHours": 0.1,
           "source": "GitHub",
           "cadence": "daily",
-          "dataAsOf": "2026-12-23T22:53:34.136Z",
-          "retrievedAt": "2026-12-23T22:53:34.136Z",
+          "dataAsOf": "2026-12-24T05:35:39.344Z",
+          "retrievedAt": "2026-12-24T05:35:39.344Z",
           "tier": "live"
         },
         {
           "name": "Wissenschaftliche Papers",
-          "value": "440K total",
+          "value": "441K total",
           "score": 75,
           "trend": "improving",
-          "fetchedAt": "2026-12-23T22:57:57.819Z",
+          "fetchedAt": "2026-12-24T05:39:13.038Z",
           "ageHours": 0,
           "source": "arXiv (cs.AI + cs.LG)",
           "cadence": "daily",
-          "dataAsOf": "2026-12-23T22:57:57.819Z",
-          "retrievedAt": "2026-12-23T22:57:57.819Z",
+          "dataAsOf": "2026-12-24T05:39:13.038Z",
+          "retrievedAt": "2026-12-24T05:39:13.038Z",
           "tier": "live"
         }
       ]
     },
     "momentum": {
-      "value": 80,
+      "value": 81,
       "weight": 0.1,
       "label": "EXZELLENT",
       "zone": "excellent",
-      "trend": "declining",
-      "change": -1,
-      "positiveCount": 16,
+      "trend": "improving",
+      "change": 1,
+      "positiveCount": 17,
       "negativeCount": 4,
-      "totalIndicators": 20,
+      "totalIndicators": 21,
       "indicators": [
         {
           "name": "Lebenserwartung",
@@ -602,6 +601,12 @@
           "name": "Arbeitslosigkeit",
           "direction": "improving",
           "change": "-19.1%",
+          "icon": "up"
+        },
+        {
+          "name": "BIP pro Kopf",
+          "direction": "improving",
+          "change": "+14.1%",
           "icon": "up"
         },
         {
@@ -1543,15 +1548,8 @@
       "source": "NOAA"
     },
     "airQuality": {
-      "globalAvgAQI": 80,
+      "globalAvgAQI": 89,
       "cleanestCities": [
-        {
-          "city": "Sydney",
-          "country": "AU",
-          "aqi": 12,
-          "lat": null,
-          "lng": null
-        },
         {
           "city": "Tokyo",
           "country": "JP",
@@ -1562,21 +1560,28 @@
         {
           "city": "Moscow",
           "country": "RU",
-          "aqi": 17,
+          "aqi": 16,
           "lat": null,
           "lng": null
         },
         {
-          "city": "Los Angeles",
-          "country": "US",
-          "aqi": 31,
+          "city": "Sydney",
+          "country": "AU",
+          "aqi": 16,
           "lat": null,
           "lng": null
         },
         {
-          "city": "New York",
-          "country": "US",
-          "aqi": 35,
+          "city": "Berlin",
+          "country": "DE",
+          "aqi": 21,
+          "lat": null,
+          "lng": null
+        },
+        {
+          "city": "São Paulo",
+          "country": "BR",
+          "aqi": 46,
           "lat": null,
           "lng": null
         }
@@ -1585,7 +1590,7 @@
         {
           "city": "Delhi",
           "country": "IN",
-          "aqi": 328,
+          "aqi": 295,
           "lat": null,
           "lng": null
         },
@@ -1597,23 +1602,23 @@
           "lng": null
         },
         {
+          "city": "Beijing",
+          "country": "CN",
+          "aqi": 160,
+          "lat": null,
+          "lng": null
+        },
+        {
           "city": "Istanbul",
           "country": "TR",
-          "aqi": 88,
+          "aqi": 101,
           "lat": null,
           "lng": null
         },
         {
-          "city": "Berlin",
-          "country": "DE",
-          "aqi": 59,
-          "lat": null,
-          "lng": null
-        },
-        {
-          "city": "Paris",
-          "country": "FR",
-          "aqi": 53,
+          "city": "Los Angeles",
+          "country": "US",
+          "aqi": 58,
           "lat": null,
           "lng": null
         }
@@ -2239,7 +2244,7 @@
       "endangered": 55729,
       "criticallyEndangered": 30213,
       "source": "GBIF / IUCN",
-      "fetchedAt": "2026-12-23T22:55:36.209Z",
+      "fetchedAt": "2026-12-24T05:37:47.935Z",
       "ageHours": 0
     },
     "weather": [
@@ -2248,11 +2253,11 @@
         "lat": 52.52,
         "lng": 13.41,
         "current": {
-          "time": "2026-12-23T23:30",
+          "time": "2026-12-24T06:30",
           "interval": 900,
-          "temperature_2m": 5.7,
-          "relative_humidity_2m": 86,
-          "wind_speed_10m": 13.2,
+          "temperature_2m": 7.9,
+          "relative_humidity_2m": 90,
+          "wind_speed_10m": 15.8,
           "weather_code": 61
         }
       },
@@ -2261,11 +2266,11 @@
         "lat": 40.71,
         "lng": -74.01,
         "current": {
-          "time": "2026-12-23T17:30",
+          "time": "2026-12-24T00:30",
           "interval": 900,
-          "temperature_2m": 14,
-          "relative_humidity_2m": 81,
-          "wind_speed_10m": 22.9,
+          "temperature_2m": 15.4,
+          "relative_humidity_2m": 84,
+          "wind_speed_10m": 33,
           "weather_code": 3
         }
       },
@@ -2274,11 +2279,11 @@
         "lat": 35.68,
         "lng": 139.69,
         "current": {
-          "time": "2026-12-24T07:30",
+          "time": "2026-12-24T14:30",
           "interval": 900,
-          "temperature_2m": 5.7,
-          "relative_humidity_2m": 96,
-          "wind_speed_10m": 2.7,
+          "temperature_2m": 16.3,
+          "relative_humidity_2m": 44,
+          "wind_speed_10m": 6.8,
           "weather_code": 0
         }
       },
@@ -2287,12 +2292,12 @@
         "lat": -33.87,
         "lng": 151.21,
         "current": {
-          "time": "2026-12-24T09:30",
+          "time": "2026-12-24T16:30",
           "interval": 900,
-          "temperature_2m": 19.8,
-          "relative_humidity_2m": 54,
-          "wind_speed_10m": 15.9,
-          "weather_code": 0
+          "temperature_2m": 19.1,
+          "relative_humidity_2m": 65,
+          "wind_speed_10m": 29,
+          "weather_code": 53
         }
       },
       {
@@ -2300,12 +2305,12 @@
         "lat": -23.55,
         "lng": -46.63,
         "current": {
-          "time": "2026-12-23T19:30",
+          "time": "2026-12-24T02:30",
           "interval": 900,
-          "temperature_2m": 29.1,
-          "relative_humidity_2m": 62,
-          "wind_speed_10m": 5.4,
-          "weather_code": 2
+          "temperature_2m": 24.6,
+          "relative_humidity_2m": 82,
+          "wind_speed_10m": 1.4,
+          "weather_code": 0
         }
       },
       {
@@ -2313,12 +2318,12 @@
         "lat": 6.45,
         "lng": 3.4,
         "current": {
-          "time": "2026-12-23T23:30",
+          "time": "2026-12-24T06:30",
           "interval": 900,
-          "temperature_2m": 28.6,
-          "relative_humidity_2m": 84,
-          "wind_speed_10m": 13.6,
-          "weather_code": 0
+          "temperature_2m": 28.2,
+          "relative_humidity_2m": 85,
+          "wind_speed_10m": 12.8,
+          "weather_code": 1
         }
       },
       {
@@ -2326,11 +2331,11 @@
         "lat": 19.08,
         "lng": 72.88,
         "current": {
-          "time": "2026-12-24T04:00",
+          "time": "2026-12-24T11:00",
           "interval": 900,
-          "temperature_2m": 22.6,
-          "relative_humidity_2m": 70,
-          "wind_speed_10m": 3.2,
+          "temperature_2m": 29.7,
+          "relative_humidity_2m": 39,
+          "wind_speed_10m": 1.5,
           "weather_code": 0
         }
       },
@@ -2339,12 +2344,12 @@
         "lat": 51.51,
         "lng": -0.13,
         "current": {
-          "time": "2026-12-23T22:30",
+          "time": "2026-12-24T05:30",
           "interval": 900,
-          "temperature_2m": 12.2,
-          "relative_humidity_2m": 82,
-          "wind_speed_10m": 18.7,
-          "weather_code": 2
+          "temperature_2m": 11,
+          "relative_humidity_2m": 73,
+          "wind_speed_10m": 10.4,
+          "weather_code": 1
         }
       }
     ],
@@ -3307,7 +3312,7 @@
       "source": "UNHCR Refugee Data Finder (2026)",
       "dataYear": 2026,
       "isFallback": false,
-      "fetchedAt": "2026-12-23T22:56:31.473Z",
+      "fetchedAt": "2026-12-24T05:38:50.374Z",
       "ageHours": 0
     },
     "freedom": {
@@ -6229,7 +6234,129 @@
       "source": "World Bank / ILO"
     },
     "gdpPerCapita": {
-      "history": [],
+      "current": 14437,
+      "history": [
+        {
+          "year": 1996,
+          "value": 5507
+        },
+        {
+          "year": 1997,
+          "value": 5407
+        },
+        {
+          "year": 1998,
+          "value": 5301
+        },
+        {
+          "year": 1999,
+          "value": 5400
+        },
+        {
+          "year": 2000,
+          "value": 5511
+        },
+        {
+          "year": 2001,
+          "value": 5403
+        },
+        {
+          "year": 2002,
+          "value": 5538
+        },
+        {
+          "year": 2003,
+          "value": 6128
+        },
+        {
+          "year": 2004,
+          "value": 6816
+        },
+        {
+          "year": 2005,
+          "value": 7288
+        },
+        {
+          "year": 2006,
+          "value": 7801
+        },
+        {
+          "year": 2007,
+          "value": 8683
+        },
+        {
+          "year": 2008,
+          "value": 9423
+        },
+        {
+          "year": 2009,
+          "value": 8826
+        },
+        {
+          "year": 2010,
+          "value": 9553
+        },
+        {
+          "year": 2011,
+          "value": 10495
+        },
+        {
+          "year": 2012,
+          "value": 10595
+        },
+        {
+          "year": 2013,
+          "value": 10758
+        },
+        {
+          "year": 2014,
+          "value": 10911
+        },
+        {
+          "year": 2015,
+          "value": 10194
+        },
+        {
+          "year": 2016,
+          "value": 10241
+        },
+        {
+          "year": 2017,
+          "value": 10789
+        },
+        {
+          "year": 2018,
+          "value": 11351
+        },
+        {
+          "year": 2019,
+          "value": 11425
+        },
+        {
+          "year": 2020,
+          "value": 11008
+        },
+        {
+          "year": 2021,
+          "value": 12483
+        },
+        {
+          "year": 2022,
+          "value": 12885
+        },
+        {
+          "year": 2023,
+          "value": 13330
+        },
+        {
+          "year": 2024,
+          "value": 13747
+        },
+        {
+          "year": 2025,
+          "value": 14437
+        }
+      ],
       "source": "World Bank"
     },
     "trade": {
@@ -6359,20 +6486,20 @@
       "source": "World Bank"
     },
     "cryptoFearGreed": {
-      "value": 10,
+      "value": 13,
       "label": "Extreme Fear",
-      "timestamp": "2026-12-23T00:00:00.000Z"
+      "timestamp": "2026-12-24T00:00:00.000Z"
     },
     "exchangeRates": {
-      "EUR": 0.934368,
-      "GBP": 0.781844,
-      "JPY": 161.641948,
-      "CNY": 6.712404,
-      "INR": 92.819297,
-      "BRL": 5.658796,
-      "RUB": 82.667452,
-      "KRW": 1337.544435,
-      "CHF": 0.864931
+      "EUR": 0.936496,
+      "GBP": 0.784152,
+      "JPY": 161.81486,
+      "CNY": 6.711443,
+      "INR": 92.913407,
+      "BRL": 5.652547,
+      "RUB": 82.55714,
+      "KRW": 1338.187166,
+      "CHF": 0.865858
     }
   },
   "progress": {
@@ -6493,112 +6620,86 @@
           "value": 3271296
         }
       ],
-      "latestArxiv": [
-        {
-          "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-          "published": "2026-12-22T18:59:59Z",
-          "category": "cs.CV"
-        },
-        {
-          "title": "Testing the classicality of spin at particle colliders",
-          "published": "2026-12-22T18:59:37Z",
-          "category": "hep-ph"
-        },
-        {
-          "title": "Finding the sink of an acyclic unique sink orientation takes superpolynomial time",
-          "published": "2026-12-22T18:59:35Z",
-          "category": "cs.DS"
-        },
-        {
-          "title": "The Non-Abelian Quantum Geometry of the Intrinsic Spin Hall Effect",
-          "published": "2026-12-22T18:59:22Z",
-          "category": "cond-mat.mes-hall"
-        },
-        {
-          "title": "Sample rates for covariance estimation on the sphere",
-          "published": "2026-12-22T18:59:14Z",
-          "category": "math.ST"
-        }
-      ],
+      "latestArxiv": [],
       "source": "World Bank / NSF (IP.JRN.ARTC.SC)"
     },
     "github": {
-      "reposCreated24h": 375765,
+      "reposCreated24h": 372409,
       "reposOver50kStars": 555,
       "topRepos": [
         {
           "name": "codecrafters-io/build-your-own-x",
-          "stars": 570778,
-          "forks": 53201,
+          "stars": 570811,
+          "forks": 53203,
           "language": "Markdown",
-          "updated": "2026-12-23T22:53:34Z"
+          "updated": "2026-12-24T05:14:28Z"
         },
         {
           "name": "sindresorhus/awesome",
-          "stars": 557463,
-          "forks": 39284,
+          "stars": 557566,
+          "forks": 39273,
           "language": null,
-          "updated": "2026-12-23T22:53:24Z"
+          "updated": "2026-12-24T05:33:15Z"
         },
         {
           "name": "morluto/rea",
-          "stars": 508911,
-          "forks": 121188,
+          "stars": 509142,
+          "forks": 121228,
           "language": "TypeScript",
-          "updated": "2026-12-23T22:52:59Z"
+          "updated": "2026-12-24T05:34:15Z"
         },
         {
           "name": "public-apis/public-apis",
-          "stars": 506076,
-          "forks": 57677,
+          "stars": 506115,
+          "forks": 57684,
           "language": "Python",
-          "updated": "2026-12-23T22:27:59Z"
+          "updated": "2026-12-24T05:33:01Z"
         },
         {
           "name": "freeCodeCamp/freeCodeCamp",
-          "stars": 460534,
-          "forks": 46921,
+          "stars": 460515,
+          "forks": 46894,
           "language": "TypeScript",
-          "updated": "2026-12-23T22:30:26Z"
+          "updated": "2026-12-24T05:31:17Z"
         },
         {
           "name": "EbookFoundation/free-programming-books",
-          "stars": 404248,
-          "forks": 67399,
+          "stars": 404262,
+          "forks": 67394,
           "language": "Python",
-          "updated": "2026-12-23T22:04:55Z"
+          "updated": "2026-12-24T05:25:08Z"
         },
         {
           "name": "openclaw/openclaw",
-          "stars": 396679,
-          "forks": 83276,
+          "stars": 396691,
+          "forks": 83280,
           "language": "TypeScript",
-          "updated": "2026-12-23T22:49:34Z"
+          "updated": "2026-12-24T05:33:15Z"
         },
         {
           "name": "donnemartin/system-design-primer",
-          "stars": 381291,
-          "forks": 59597,
+          "stars": 381317,
+          "forks": 59593,
           "language": "Python",
-          "updated": "2026-12-23T22:36:14Z"
+          "updated": "2026-12-24T05:15:41Z"
         },
         {
           "name": "nilbuild/developer-roadmap",
-          "stars": 374459,
-          "forks": 45541,
+          "stars": 374471,
+          "forks": 45543,
           "language": "TypeScript",
-          "updated": "2026-12-23T22:28:49Z"
+          "updated": "2026-12-24T05:35:01Z"
         },
         {
           "name": "jwasham/coding-interview-university",
-          "stars": 366084,
-          "forks": 85241,
+          "stars": 366090,
+          "forks": 85230,
           "language": null,
-          "updated": "2026-12-23T22:35:07Z"
+          "updated": "2026-12-24T04:26:20Z"
         }
       ],
       "source": "GitHub Search API",
-      "fetchedAt": "2026-12-23T22:53:34.136Z"
+      "fetchedAt": "2026-12-24T05:35:39.344Z"
     },
     "internet": {
       "penetration": 74.1,
@@ -7081,6 +7182,18 @@
     },
     "spaceflight": [
       {
+        "title": "NASA orders emergency spacewalks to replace space station cooling system pump",
+        "published": "2026-12-24T01:34:58Z",
+        "source": "Spaceflight Now",
+        "summary": "An ammonia pump in one of the International Space Station's two primary cooling systems failed Monday, prompting power downs to prevent critical equipment from overheating. NASA managers Tuesday order"
+      },
+      {
+        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "published": "2026-12-23T22:42:08Z",
+        "source": "NASA",
+        "summary": "Written by Lucy Thompson, Senior Research Scientist, University of New Brunswick, Canada Earth planning date: Monday, Dec. 21, 2026 I have the privilege of composing our last blog of the year as we pl"
+      },
+      {
         "title": "Humanity now has its first Fully Recoverable Rocket",
         "published": "2026-12-23T22:36:15Z",
         "source": "NASASpaceflight",
@@ -7127,18 +7240,6 @@
         "published": "2026-12-23T06:00:13Z",
         "source": "European Spaceflight",
         "summary": "Spanish rocket builder PLD Space has completed a 120-second hot fire test of its TEPREL-C rocket engine and a wet dress rehearsal of an integrated MIURA 5 first stage. The company confirmed it is stil"
-      },
-      {
-        "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
-        "published": "2026-12-23T05:05:00Z",
-        "source": "NASA",
-        "summary": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a di"
-      },
-      {
-        "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher",
-        "published": "2026-12-22T23:26:38Z",
-        "source": "Spaceflight Now",
-        "summary": "SpaceX caught its Starship upper stage Tuesday afternoon at the end of a daylong orbital flight and just more than 22 hours after catching the Super Heavy booster that helped power it about 171 miles "
       }
     ]
   },
@@ -7146,153 +7247,179 @@
     "earthquakes": {
       "last24h": [
         {
-          "location": "27 km NNW of Port-Olry, Vanuatu",
-          "magnitude": 5,
-          "depth": 86.662,
-          "lat": -14.8093,
-          "lng": 166.9776,
-          "time": "2026-12-23T22:20:51.743Z",
-          "tsunami": false,
-          "type": "earthquake"
-        },
-        {
-          "location": "Kermadec Islands, New Zealand",
-          "magnitude": 4.8,
-          "depth": 10,
-          "lat": -30.1158,
-          "lng": -178.4153,
-          "time": "2026-12-23T21:58:43.595Z",
-          "tsunami": false,
-          "type": "earthquake"
-        },
-        {
-          "location": "97 km S of Adak, Alaska",
-          "magnitude": 4.3,
-          "depth": 29.316,
-          "lat": 51.0111,
-          "lng": -176.3815,
-          "time": "2026-12-23T20:58:29.784Z",
-          "tsunami": false,
-          "type": "earthquake"
-        },
-        {
-          "location": "9 km SSE of Susitna North, Alaska",
-          "magnitude": 2.7,
-          "depth": 49.8,
-          "lat": 62.082,
-          "lng": -149.812,
-          "time": "2026-12-23T20:53:11.834Z",
-          "tsunami": false,
-          "type": "earthquake"
-        },
-        {
-          "location": "1 km SW of Brawley, CA",
-          "magnitude": 2.7,
-          "depth": 12.68,
-          "lat": 32.97383,
-          "lng": -115.538,
-          "time": "2026-12-23T20:23:07.740Z",
-          "tsunami": false,
-          "type": "earthquake"
-        },
-        {
-          "location": "124 km S of Kokopo, Papua New Guinea",
+          "location": "88 km SE of Shinmachi, Japan",
           "magnitude": 5.1,
-          "depth": 10,
-          "lat": -5.4651,
-          "lng": 152.2608,
-          "time": "2026-12-23T20:12:15.246Z",
+          "depth": 42.351,
+          "lat": 34.6553,
+          "lng": 141.0788,
+          "time": "2026-12-24T04:06:29.632Z",
           "tsunami": false,
           "type": "earthquake"
         },
         {
-          "location": "32 km N of Kerben, Kyrgyzstan",
-          "magnitude": 4.4,
+          "location": "western Xizang",
+          "magnitude": 4.2,
           "depth": 10,
-          "lat": 41.7849,
-          "lng": 71.7139,
-          "time": "2026-12-23T19:45:54.433Z",
+          "lat": 34.418,
+          "lng": 86.715,
+          "time": "2026-12-24T03:29:11.270Z",
           "tsunami": false,
           "type": "earthquake"
         },
         {
-          "location": "147 km ESE of Nikolski, Alaska",
+          "location": "68 km ENE of Chignik, Alaska",
+          "magnitude": 3.2,
+          "depth": 54.4,
+          "lat": 56.452,
+          "lng": -157.33,
+          "time": "2026-12-24T03:11:31.619Z",
+          "tsunami": false,
+          "type": "earthquake"
+        },
+        {
+          "location": "1 km S of Cumbre de Barranca Honda, Mexico",
+          "magnitude": 4.2,
+          "depth": 40.422,
+          "lat": 16.7213,
+          "lng": -98.3367,
+          "time": "2026-12-24T03:02:07.579Z",
+          "tsunami": false,
+          "type": "earthquake"
+        },
+        {
+          "location": "18 km SE of Silver Springs, Nevada",
+          "magnitude": 3.17,
+          "depth": 7.1159,
+          "lat": 39.3,
+          "lng": -119.0737,
+          "time": "2026-12-24T02:16:49.814Z",
+          "tsunami": false,
+          "type": "earthquake"
+        },
+        {
+          "location": "254 km SSE of Amahai, Indonesia",
+          "magnitude": 4.6,
+          "depth": 187.454,
+          "lat": -5.4834,
+          "lng": 129.7653,
+          "time": "2026-12-24T02:04:11.887Z",
+          "tsunami": false,
+          "type": "earthquake"
+        },
+        {
+          "location": "9 km WNW of Ōzu, Japan",
+          "magnitude": 4.5,
+          "depth": 48.282,
+          "lat": 33.5463,
+          "lng": 132.461,
+          "time": "2026-12-24T01:55:45.185Z",
+          "tsunami": false,
+          "type": "earthquake"
+        },
+        {
+          "location": "9 km S of Greenfield, Ohio",
           "magnitude": 3,
-          "depth": 2.7,
-          "lat": 52.546,
-          "lng": -166.778,
-          "time": "2026-12-23T19:23:20.706Z",
+          "depth": 2.634,
+          "lat": 39.2647,
+          "lng": -83.3773,
+          "time": "2026-12-24T01:53:34.740Z",
           "tsunami": false,
           "type": "earthquake"
         }
       ],
-      "total24h": 47,
+      "total24h": 51,
       "source": "USGS"
     },
     "newsSentiment": {
-      "score": -0.43,
-      "distribution": [
-        -4,
-        -3,
-        -7,
-        -9,
-        -25,
-        -13,
-        -19,
-        -24,
-        -44,
-        -49,
-        82,
-        59,
-        45,
-        25,
-        22,
-        13,
-        12,
-        2,
-        2,
-        1,
-        0
-      ],
+      "score": null,
+      "distribution": [],
       "history24h": [],
       "source": "GDELT",
-      "fetchedAt": "2026-12-23T22:55:25.673Z"
+      "unavailable": true
     },
     "cryptoFearGreed": {
-      "value": 10,
+      "value": 13,
       "label": "Extreme Fear",
       "source": "Alternative.me"
     },
     "news": [
       {
-        "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-        "pubDate": "Wed, 23 Dec 2026 22:32:54 +0000",
-        "link": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss",
+        "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+        "pubDate": "Thu, 24 Dec 2026 05:21:14 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss",
         "source": "Al Jazeera"
       },
       {
+        "title": "US and China agree to extend trade truce by six months",
+        "pubDate": "Thu, 24 Dec 2026 04:50:47 GMT",
+        "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&amp;at_campaign=rss",
+        "source": "BBC World"
+      },
+      {
+        "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
+        "pubDate": "Thu, 24 Dec 2026 04:36:40 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "Pakistani airstrikes kill several in Afghanistan as cross-border fighting escalates",
+        "pubDate": "Thu, 24 Dec 2026 04:19:44 GMT",
+        "link": "https://www.france24.com/en/asia-pacific/20261224-pakistani-airstrikes-kill-several-in-afghanistan-as-cross-border-fighting-escalates",
+        "source": "France24"
+      },
+      {
+        "title": "Chile: Wildfire - DREF Final Report (MDRCL019)",
+        "pubDate": "Thu, 24 Dec 2026 03:48:37 +0000",
+        "link": "https://reliefweb.int/report/chile/chile-wildfire-dref-final-report-mdrcl019",
+        "source": "ReliefWeb"
+      },
+      {
+        "title": "Finland shoots down flying object, probes suspected airspace violation",
+        "pubDate": "Thu, 24 Dec 2026 03:46:57 +0000",
+        "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
+        "source": "Al Jazeera"
+      },
+      {
+        "title": "oPt: Shelters Flood Impact &amp; Exposure Analysis in Khan Yunis Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+        "pubDate": "Thu, 24 Dec 2026 03:38:37 +0000",
+        "link": "https://reliefweb.int/map/occupied-palestinian-territory/shelters-flood-impact-exposure-analysis-khan-yunis-governorate-imagery-analysis-11122026-published-18122026-v1",
+        "source": "ReliefWeb"
+      },
+      {
+        "title": "oPt: Shelter Flood and Storm Impact &amp; Exposure Analysis in Gaza Governorate (Imagery Analysis: 11/12/2026 Published 18/12/2026 V1.)",
+        "pubDate": "Thu, 24 Dec 2026 03:32:47 +0000",
+        "link": "https://reliefweb.int/map/occupied-palestinian-territory/shelter-flood-and-storm-impact-exposure-analysis-gaza-governorate-imagery-analysis-11122026-published-18122026-v1",
+        "source": "ReliefWeb"
+      },
+      {
+        "title": "Dozens killed by El Niño-fueled heavy rain in Peru",
+        "pubDate": "Thu, 24 Dec 2026 03:31:05 GMT",
+        "link": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru",
+        "source": "France24"
+      },
+      {
         "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-        "pubDate": "Wed, 23 Dec 2026 22:16:20 GMT",
+        "pubDate": "Thu, 24 Dec 2026 01:46:12 GMT",
         "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss",
         "source": "BBC World"
       },
       {
-        "title": "oPt: WFP Palestine External Situation Report #102, 23 December 2026",
-        "pubDate": "Wed, 23 Dec 2026 21:57:40 +0000",
-        "link": "https://reliefweb.int/report/occupied-palestinian-territory/wfp-palestine-external-situation-report-102-23-december-2026",
-        "source": "ReliefWeb"
+        "title": "US and China extend trade truce by six months, freezing tariffs until July",
+        "pubDate": "Thu, 24 Dec 2026 00:54:09 GMT",
+        "link": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july",
+        "source": "France24"
       },
       {
-        "title": "Why are Democrats calling out Trump’s $25m Red Cross building deal?",
-        "pubDate": "Wed, 23 Dec 2026 21:54:24 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/why-are-democrats-calling-out-trumps-25m-red-cross-building-deal?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+        "pubDate": "Wed, 23 Dec 2026 23:54:02 GMT",
+        "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&amp;at_campaign=rss",
+        "source": "BBC World"
       },
       {
-        "title": "South Korean students protest ousting of Supreme Court chief justice",
-        "pubDate": "Wed, 23 Dec 2026 21:43:40 +0000",
-        "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/south-korean-students-protest-ousting-of-supreme-court-chief-justice?traffic_source=rss",
-        "source": "Al Jazeera"
+        "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
+        "pubDate": "Wed, 23 Dec 2026 22:42:08 +0000",
+        "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
+        "source": "NASA"
       },
       {
         "title": "Year in Review 2026: Aspiring to a safer world for displaced people - USA for UNHCR",
@@ -7301,46 +7428,10 @@
         "source": "UNHCR"
       },
       {
-        "title": "UN gives final approval to Catherine Pollard as caretaker secretary-general",
-        "pubDate": "Wed, 23 Dec 2026 21:05:23 GMT",
-        "link": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general",
-        "source": "France24"
-      },
-      {
         "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
         "pubDate": "Wed, 23 Dec 2026 20:55:41 GMT",
         "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
         "source": "Guardian"
-      },
-      {
-        "title": "Spain's conservatives take control of new parliament with support from far right",
-        "pubDate": "Wed, 23 Dec 2026 19:00:10 GMT",
-        "link": "https://www.france24.com/en/europe/20261223-spain-conservatives-take-control-of-new-parliament-with-support-from-far-right",
-        "source": "France24"
-      },
-      {
-        "title": "How the ‘pink city’ of Toulouse became France’s third largest",
-        "pubDate": "Wed, 23 Dec 2026 18:49:29 GMT",
-        "link": "https://www.france24.com/en/france/20261223-you-have-heard-of-paris-but-what-about-france-new-third-most-popular-city-toulouse",
-        "source": "France24"
-      },
-      {
-        "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-        "pubDate": "Wed, 23 Dec 2026 18:43:15 GMT",
-        "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&amp;at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
-        "title": "COLOMBIA: Impacto de la situación humanitaria entre enero y noviembre de 2026",
-        "pubDate": "Wed, 23 Dec 2026 18:00:28 +0000",
-        "link": "https://reliefweb.int/report/colombia/colombia-impacto-de-la-situacion-humanitaria-entre-enero-y-noviembre-de-2026",
-        "source": "ReliefWeb"
-      },
-      {
-        "title": "World: Public Health Situation Analysis (PHSA) - Impact of El Nino in the European Region (21 December 2026)",
-        "pubDate": "Wed, 23 Dec 2026 17:12:39 +0000",
-        "link": "https://reliefweb.int/report/world/public-health-situation-analysis-phsa-impact-el-nino-european-region-21-december-2026",
-        "source": "ReliefWeb"
       },
       {
         "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
@@ -7349,21 +7440,9 @@
         "source": "NASA"
       },
       {
-        "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-        "pubDate": "Wed, 23 Dec 2026 16:56:28 GMT",
-        "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&amp;at_campaign=rss",
-        "source": "BBC World"
-      },
-      {
         "title": "NASA&#8217;s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
         "pubDate": "Wed, 23 Dec 2026 16:02:41 +0000",
         "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-        "source": "NASA"
-      },
-      {
-        "title": "Christmas in Low Earth Orbit",
-        "pubDate": "Wed, 23 Dec 2026 15:53:02 +0000",
-        "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
         "source": "NASA"
       },
       {
@@ -7436,7 +7515,7 @@
         "sunspots": 67
       }
     ],
-    "lastUpdated": "2026-12-23T22:58:10.360Z"
+    "lastUpdated": "2026-12-24T05:39:20.104Z"
   },
   "momentum": {
     "indicators": [
@@ -7492,6 +7571,12 @@
         "name": "Arbeitslosigkeit",
         "direction": "improving",
         "change": "-19.1%",
+        "icon": "up"
+      },
+      {
+        "name": "BIP pro Kopf",
+        "direction": "improving",
+        "change": "+14.1%",
         "icon": "up"
       },
       {
@@ -7649,455 +7734,455 @@
       "name": "NASA GISTEMP",
       "url": "https://data.giss.nasa.gov/gistemp/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA (CO2)",
       "url": "https://gml.noaa.gov/ccgg/trends/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA Mauna Loa CO2 Monthly",
       "url": "https://gml.noaa.gov/webdata/ccgg/trends/co2/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA NCEI (Ocean SST)",
       "url": "https://www.ncei.noaa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA NCEI (Monthly Temp)",
       "url": "https://www.ncei.noaa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA STAR (Sea Level)",
       "url": "https://www.star.nesdis.noaa.gov/socd/lsa/SeaLevelRise/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NASA Sea Level",
       "url": "https://sealevel.nasa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NOAA Coral Reef Watch",
       "url": "https://coralreefwatch.noaa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "Open-Meteo",
       "url": "https://open-meteo.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "Open-Meteo (Air Quality)",
       "url": "https://air-quality-api.open-meteo.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "WAQI (Air Quality)",
       "url": "https://aqicn.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "World Bank (Environment)",
       "url": "https://data.worldbank.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "World Bank (Forest Area)",
       "url": "https://data.worldbank.org/indicator/AG.LND.FRST.ZS",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "World Bank (Renewable Energy)",
       "url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "NSIDC (Arktis)",
       "url": "https://nsidc.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "Our World in Data (CO2 backup)",
       "url": "https://ourworldindata.org/co2-emissions",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "GBIF (Biodiversity)",
       "url": "https://www.gbif.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "IUCN Red List",
       "url": "https://www.iucnredlist.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "environment"
     },
     {
       "name": "World Bank (Society)",
       "url": "https://data.worldbank.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "World Bank (Health: Life Exp/DTP3)",
       "url": "https://data.worldbank.org/topic/health",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "World Bank (Hunger)",
       "url": "https://data.worldbank.org/indicator/SN.ITK.DEFC.ZS",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "ACLED (Konflikte)",
       "url": "https://acleddata.com/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "UCDP (Uppsala Conflict)",
       "url": "https://ucdp.uu.se/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "ReliefWeb (Conflicts)",
       "url": "https://reliefweb.int/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "UNHCR",
       "url": "https://data.unhcr.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "Freedom House",
       "url": "https://freedomhouse.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "GDELT (Conflicts)",
       "url": "https://www.gdeltproject.org/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "disease.sh (COVID)",
       "url": "https://disease.sh/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "disease.sh (Global Outbreaks)",
       "url": "https://disease.sh/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "society"
     },
     {
       "name": "World Bank (Economy)",
       "url": "https://data.worldbank.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "IMF WEO",
       "url": "https://www.imf.org/en/Publications/WEO",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "FRED (St. Louis Fed)",
       "url": "https://fred.stlouisfed.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "Alternative.me (Fear & Greed)",
       "url": "https://alternative.me/crypto/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "CoinGecko (Crypto)",
       "url": "https://www.coingecko.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "Exchange Rate API (USD)",
       "url": "https://open.er-api.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "Exchange Rate API (EUR)",
       "url": "https://open.er-api.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "Forbes / Oxfam (Wealth)",
       "url": "https://www.forbes.com/billionaires/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "economy"
     },
     {
       "name": "World Bank (Tech)",
       "url": "https://data.worldbank.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "World Bank (Internet/Mobile)",
       "url": "https://data.worldbank.org/indicator/IT.NET.USER.ZS",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "World Bank (R&D Spending)",
       "url": "https://data.worldbank.org/indicator/GB.XPD.RSDV.GD.ZS",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "GitHub API",
       "url": "https://api.github.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "arXiv",
       "url": "https://arxiv.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "Spaceflight News",
       "url": "https://spaceflightnewsapi.net/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "ISS Tracker (Open Notify)",
       "url": "http://api.open-notify.org/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "progress"
     },
     {
       "name": "USGS Earthquakes",
       "url": "https://earthquake.usgs.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "USGS Volcanoes",
       "url": "https://volcanoes.usgs.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "GDACS (Disaster Alert EU)",
       "url": "https://www.gdacs.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "NOAA Space Weather",
       "url": "https://www.swpc.noaa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "GDELT Project",
       "url": "https://www.gdeltproject.org/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "NewsAPI (world/climate/conflict)",
       "url": "https://newsapi.org/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "UN News (RSS)",
       "url": "https://news.un.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "WHO News (RSS)",
       "url": "https://www.who.int/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "UNHCR (RSS)",
       "url": "https://www.unhcr.org/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "ReliefWeb (RSS)",
       "url": "https://reliefweb.int/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "NASA (RSS)",
       "url": "https://www.nasa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "NASA Earth Observatory",
       "url": "https://earthobservatory.nasa.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "ESA (RSS)",
       "url": "https://www.esa.int/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "NOAA Climate.gov (RSS)",
       "url": "https://www.climate.gov/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "BBC World (RSS)",
       "url": "https://www.bbc.com/news/world",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "DW News (RSS)",
       "url": "https://www.dw.com/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "Al Jazeera (RSS)",
       "url": "https://www.aljazeera.com/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "Guardian World (RSS)",
       "url": "https://www.theguardian.com/world",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "France24 (RSS)",
       "url": "https://www.france24.com/",
       "trust": 3,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "World Bank News (Google News)",
       "url": "https://news.google.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     },
     {
       "name": "IMF News (Google News)",
       "url": "https://news.google.com/",
       "trust": 2,
-      "lastUpdate": "2026-12-23",
+      "lastUpdate": "2026-12-24",
       "category": "realtime"
     }
   ]
