@@ -5,23 +5,23 @@
 
 ---
 
-## 🌍 Welt-Indikator: 67.9 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 66.2 / 100 🟢 POSITIV
 
 ```
-██████████████░░░░░░  67.9/100  ↑ +0.1
+█████████████░░░░░░░  66.2/100  ↓ -1.7
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 26.12.2026 05:23 UTC
+> **Letzte Aktualisierung:** 26.12.2026 12:45 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **48**/100 | → +0 | 25% |
-| 🟡 Gesellschaft | **56.5**/100 | ↑ +0.4 | 25% |
+| 🟡 Umwelt | **45.1**/100 | ↓ -2.9 | 25% |
+| 🟡 Gesellschaft | **56.1**/100 | ↓ -0.4 | 25% |
 | 🟢 Wirtschaft | **73**/100 | → +0 | 20% |
-| 🟢 Fortschritt | **78.2**/100 | ↓ -0.3 | 20% |
+| 🟢 Fortschritt | **78.5**/100 | ↑ +0.3 | 20% |
 | 🔵 Momentum | **81**/100 | → +0 | 10% |
 
 ---
@@ -34,7 +34,7 @@
 | Temperaturanomalie | **+1.19°C** | NASA GISTEMP |
 | CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **62** | WAQI |
+| Luftqualität (Ø) | AQI **58** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -64,7 +64,7 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **0.15** (—) | GDELT |
+| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
 | Crypto Fear & Greed | **15/100** (Extreme Fear) | Alternative.me |
 
 ---
@@ -255,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 26.12.2026 05:23 UTC | 63/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 26.12.2026 12:45 UTC | 64/65 Quellen aktiv
 </sub>
