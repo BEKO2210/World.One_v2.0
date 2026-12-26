@@ -5,23 +5,23 @@
 
 ---
 
-## 🌍 Welt-Indikator: 66.2 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 67.1 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  66.2/100  ↓ -1.7
+█████████████░░░░░░░  67.1/100  ↑ +0.9
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 26.12.2026 12:45 UTC
+> **Letzte Aktualisierung:** 26.12.2026 21:37 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **45.1**/100 | ↓ -2.9 | 25% |
-| 🟡 Gesellschaft | **56.1**/100 | ↓ -0.4 | 25% |
+| 🟡 Umwelt | **45.6**/100 | ↑ +0.5 | 25% |
+| 🟡 Gesellschaft | **56.1**/100 | → +0 | 25% |
 | 🟢 Wirtschaft | **73**/100 | → +0 | 20% |
-| 🟢 Fortschritt | **78.5**/100 | ↑ +0.3 | 20% |
+| 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
 | 🔵 Momentum | **81**/100 | → +0 | 10% |
 
 ---
@@ -255,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 26.12.2026 12:45 UTC | 64/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 26.12.2026 21:37 UTC | 64/65 Quellen aktiv
 </sub>
