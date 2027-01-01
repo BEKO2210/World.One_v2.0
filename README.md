@@ -5,24 +5,24 @@
 
 ---
 
-## 🌍 Welt-Indikator: 67 / 100 🟢 POSITIV
+## 🌍 Welt-Indikator: 68.2 / 100 🟢 POSITIV
 
 ```
-█████████████░░░░░░░  67/100  ↓ -0.9
+██████████████░░░░░░  68.2/100  ↑ +1.2
 ```
 
 > Berechnet aus hunderten Datenpunkten. Kein KI-Modell — reiner Code, reale Daten.
-> **Letzte Aktualisierung:** 01.01.2027 06:23 UTC
+> **Letzte Aktualisierung:** 01.01.2027 19:41 UTC
 
 ### Sub-Scores
 
 | Kategorie | Score | Trend | Gewichtung |
 |-----------|-------|-------|------------|
-| 🟡 Umwelt | **48.4**/100 | ↑ +0.5 | 25% |
-| 🟡 Gesellschaft | **56.1**/100 | ↓ -0.3 | 25% |
-| 🟢 Wirtschaft | **71.5**/100 | ↓ -1.6 | 20% |
+| 🟡 Umwelt | **48.5**/100 | → +0.1 | 25% |
+| 🟡 Gesellschaft | **56.4**/100 | ↑ +0.3 | 25% |
+| 🟢 Wirtschaft | **73.1**/100 | ↑ +1.6 | 20% |
 | 🟢 Fortschritt | **78.5**/100 | → +0 | 20% |
-| 🟢 Momentum | **78.9**/100 | ↓ -2.1 | 10% |
+| 🔵 Momentum | **81**/100 | ↑ +2.1 | 10% |
 
 ---
 
@@ -32,9 +32,9 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Temperaturanomalie | **+1.18°C** | NASA GISTEMP |
-| CO2-Konzentration | **427 ppm** | NOAA |
+| CO2-Konzentration | **429 ppm** | NOAA |
 | Arktis-Eisfläche | **4.81 Mio km²** (37.3% verloren) | NSIDC |
-| Luftqualität (Ø) | AQI **71** | WAQI |
+| Luftqualität (Ø) | AQI **77** | WAQI |
 
 ### 👥 Gesellschaft
 | Indikator | Wert | Quelle |
@@ -64,23 +64,25 @@
 | Indikator | Wert | Quelle |
 |-----------|------|--------|
 | Erdbeben (24h) | **8** Beben M2.5+ | USGS |
-| Nachrichten-Sentiment | **-0.42** (—) | GDELT |
+| Nachrichten-Sentiment | **0.03** (—) | GDELT |
 | Crypto Fear & Greed | **19/100** (Extreme Fear) | Alternative.me |
 
 ---
 
-## 📈 Momentum: 15/19 Trends positiv
+## 📈 Momentum: 17/21 Trends positiv
 
 <details>
-<summary>Alle 19 Indikatoren anzeigen</summary>
+<summary>Alle 21 Indikatoren anzeigen</summary>
 
-#### ✅ Verbessert sich (15)
+#### ✅ Verbessert sich (17)
 - **Lebenserwartung**: +1.6%
 - **Kindersterblichkeit**: -2.3%
 - **Erneuerbare Energie**: +12.2%
 - **Internet-Zugang**: +12.9%
 - **BIP-Wachstum**: +24.0%
 - **Inflation**: -11.9%
+- **Arbeitslosigkeit**: -19.1%
+- **BIP pro Kopf**: +14.1%
 - **Globaler Handel**: +8.6%
 - **Alphabetisierung**: +0.7%
 - **Mobilfunk**: +4.2%
@@ -253,5 +255,5 @@ Dieses Projekt wurde gebaut um zu überdauern. Die GitHub Actions Pipeline:
 ---
 
 <sub>
-Auto-generiert von der World.One Pipeline | 01.01.2027 06:23 UTC | 61/65 Quellen aktiv
+Auto-generiert von der World.One Pipeline | 01.01.2027 19:41 UTC | 64/65 Quellen aktiv
 </sub>
